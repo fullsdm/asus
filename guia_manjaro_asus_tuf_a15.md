@@ -134,7 +134,7 @@ sudo umount /dev/sdX1
 Vuelve a ejecutar `lsblk` y confirma que ninguna partición del USB conserva un punto de montaje. Después instala Ventoy con tabla GPT:
 
 ```sh
-sudo sh Ventoy2Disk.sh -i -g /dev/sdX
+sudo sh Ventoy2Disk.sh -I -g /dev/sdX
 ```
 
 Explicación:
